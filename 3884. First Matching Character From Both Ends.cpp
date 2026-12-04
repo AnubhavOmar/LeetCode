@@ -1,7 +1,11 @@
-//Solution of LeetCode Problem 
+// Solution of LeetCode Problem
 // 3884. First Matching Character From Both Ends
-// Approach -  1 (Using Two Pointers )
+// Solution in CPP
 
+// Approach - 1
+// Using Two Pointers
+// Time Complexity: O(n) - Checks character pairs from both ends until a match or the middle
+// Space Complexity: O(1) - Uses a constant amount of extra space
 class Solution {
 public:
     int firstMatchingIndex(string s) {
@@ -21,7 +25,10 @@ public:
 };
 
 
-// Approach - 2 (Using only i variable)
+// Approach - 2
+// Using Two Pointers with One Index
+// Time Complexity: O(n) - Checks character pairs from both ends until a match or the middle
+// Space Complexity: O(1) - Uses a constant amount of extra space
 
 class Solution {
 public:
